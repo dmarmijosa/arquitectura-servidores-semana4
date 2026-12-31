@@ -1,5 +1,12 @@
 # Posts API
 
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-4-000000?logo=express&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.6-3178C6?logo=typescript&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
+![Mongoose](https://img.shields.io/badge/Mongoose-8-880000?logo=mongoose&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-29-C21325?logo=jest&logoColor=white)
+
 API HTTP construida con Node.js, Express y TypeScript para gestionar posts y usuarios.
 
 ## Índice
